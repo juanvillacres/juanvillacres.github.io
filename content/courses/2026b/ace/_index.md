@@ -12,10 +12,10 @@ Nota: Las pruebas estarán disponibles bajo pedido, con el compromiso de enviar 
 
 ### Exams / Tests
 - **Prueba 1** — [Prueba 1](prueba1_3.pdf)
-- **Prueba 2** — [Prueba 1](prueba2_3.pdf)
+- **Prueba 2** — [Prueba 2](prueba2_3.pdf)
 
 ### Solutions
 #### Las soluciones son cortesía de alumnos voluntarios. Pueden contener errores, revisar con cuidado.
 
 - **Solución Prueba 1** — [por Jahir Caiza](solPrueba1_3.pdf)
-
+- **Solución Prueba 2** — [por YYY](solPrueba2_3.pdf)
