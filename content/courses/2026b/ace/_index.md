@@ -18,4 +18,4 @@ Nota: Las pruebas estarán disponibles bajo pedido, con el compromiso de enviar 
 #### Las soluciones son cortesía de alumnos voluntarios. Pueden contener errores, revisar con cuidado.
 
 - **Solución Prueba 1** — [por Jahir Caiza](solPrueba1_3.pdf)
-- **Solución Prueba 2** — [por YYYm](solPrueba2_3.pdf)
+- **Solución Prueba 2** — [por YYYm](solPrueba1_3.pdf)
