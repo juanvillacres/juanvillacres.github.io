@@ -1,0 +1,90 @@
+/* Native Hugo integration. Never style the site's global header, main or footer. */
+.bode-tool {
+  --line:var(--border); --blue:var(--accent); --on-blue:var(--on-accent);
+  --control:var(--control-border); --done:var(--accent-soft);
+  --red:#b52c3c; --green:#16805b; --active:#fff0f1;
+  --grid-major:#c2cad6; --grid-minor:#e4e8ee; --grid-sub:#edf0f4;
+  --axis:#778493; --grid-label:#778493;
+  font-family:var(--font); font-size:.92rem; line-height:1.5; min-width:0;
+}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .bode-tool {
+    --red:#ff929b; --green:#73d6ac; --active:#452a33;
+    --grid-major:#485463; --grid-minor:#343d49; --grid-sub:#2c343e;
+    --axis:#8393a7; --grid-label:#a0acba;
+  }
+}
+:root[data-theme=dark] .bode-tool {
+  --red:#ff929b; --green:#73d6ac; --active:#452a33;
+  --grid-major:#485463; --grid-minor:#343d49; --grid-sub:#2c343e;
+  --axis:#8393a7; --grid-label:#a0acba;
+}
+.bode-tool *{box-sizing:border-box}
+.bode-tool [hidden]{display:none!important}
+.bode-tool p{margin:6px 0}
+.bode-tool h2{font-size:1.05rem;line-height:1.35;margin:0 0 10px;letter-spacing:-.015em}
+.bode-tool .muted,.bode-tool small,.bode-tool .tag{color:var(--muted)}
+.bode-tool small,.bode-tool .tag{font-size:.83rem}
+.bode-tool .bode-toolbar{display:flex;justify-content:flex-end;margin-bottom:12px}
+.bode-tool .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin:0 0 14px;min-width:0}
+.bode-tool .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bode-tool .grow{flex:1;min-width:min(220px,100%)}
+.bode-tool input,.bode-tool select,.bode-tool button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:var(--radius);padding:8px 10px;max-width:100%}
+.bode-tool input[type=text]{width:100%;font-family:var(--mono);font-size:1.03rem}
+.bode-tool input[type=number]{width:80px}
+.bode-tool input[type=checkbox]{accent-color:var(--blue);flex:none}
+.bode-tool button{cursor:pointer;font-weight:600}
+.bode-tool button.primary{background:var(--blue);color:var(--on-blue);border-color:var(--blue)}
+.bode-tool button:disabled{opacity:.45;cursor:not-allowed}
+.bode-tool button:hover:not(:disabled){filter:brightness(.95)}
+.bode-tool :focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.bode-tool .error{color:var(--red);white-space:pre-wrap;overflow-wrap:anywhere}
+.bode-tool .formula{font-family:var(--mono);overflow-wrap:anywhere}
+.bode-tool .workspace{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}
+.bode-tool .chartarea,.bode-tool .charts>div{min-width:0}
+.bode-tool .charts{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.bode-tool .charts h2{text-align:center;margin:10px 0 4px}
+.bode-tool .plot{display:block;width:100%;height:auto;max-height:360px;touch-action:pan-y}
+.bode-tool .legend{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;font-size:.8rem;min-height:25px;margin:0 0 8px}
+.bode-tool .sample{display:inline-block;width:24px;vertical-align:middle;border-top:3px solid;margin-right:6px}
+.bode-tool .dashed{border-top-style:dashed}
+.bode-tool .current-legend{color:var(--red);font-weight:600}
+.bode-tool .sidebar{min-width:0;border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:10px}
+.bode-tool .viewlabel{font-weight:600}
+.bode-tool .sidebar select{width:100%}
+.bode-tool .stage{font-size:1.02rem;line-height:1.35;font-weight:650}
+.bode-tool .sidebar-stage p{font-size:.86rem}
+.bode-tool .sidebar-stage .formula{font-size:.82rem}
+.bode-tool .stepbar{height:6px;background:var(--surface-2);border-radius:10px;overflow:hidden;margin:8px 0}
+.bode-tool .stepbar>div{height:100%;background:var(--blue);transition:width .18s}
+.bode-tool .navbuttons,.bode-tool .options{display:grid;gap:8px}
+.bode-tool .options{border-top:1px solid var(--line);padding-top:10px;font-size:.85rem}
+.bode-tool .options label{display:flex;align-items:flex-start;gap:6px}
+.bode-tool .options input{margin-top:4px}
+.bode-tool .tablewrap{overflow-x:auto}
+.bode-tool table{border-collapse:collapse;width:100%;font-size:.84rem}
+.bode-tool th,.bode-tool td{padding:8px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.bode-tool th{color:var(--muted);font-weight:600}
+.bode-tool tr.active{background:var(--active)}
+.bode-tool tr.done{background:var(--done)}
+.bode-tool details summary{cursor:pointer;font-weight:600}
+.bode-tool kbd{border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+@media(min-width:780px){
+ .bode-tool .workspace{grid-template-columns:minmax(0,1fr) 224px}
+ .bode-tool .sidebar{position:sticky;top:84px;border-top:0;border-left:1px solid var(--line);padding:0 0 0 14px}
+}
+@media(max-width:779px){.bode-tool .navbuttons{grid-template-columns:repeat(3,minmax(0,1fr))}.bode-tool .navbuttons button{padding:8px 3px;font-size:.8rem}}
+/* Projection only changes the tool's display; the native website header stays. */
+.bode-tool.presentation .hidepresent{display:none!important}
+.bode-tool.presentation .plot{max-height:none}
+@media(min-width:1100px){
+ .bode-page:has(.bode-tool.presentation){max-width:none;width:calc(100% - 64px)}
+ .bode-tool.presentation .charts[data-view=both]{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:520px){.bode-tool .panel{padding:10px}.bode-tool .plot{max-height:none}.bode-tool .legend{gap:8px}}
+@media print{
+ body:has(.bode-tool) .site-header,body:has(.bode-tool) .site-footer,.bode-page>.breadcrumb,.bode-page>.return-link{display:none!important}
+ .bode-tool{--surface:#fff;--surface-2:#e9edf2;--ink:#222832;--muted:#515b69;--line:#cdd3dc;--blue:#205da8;--red:#b52c3c;--green:#16805b;--axis:#778493;--grid-major:#c2cad6;--grid-minor:#e4e8ee;--grid-sub:#edf0f4;--grid-label:#778493;color:var(--ink);color-scheme:light}
+ .bode-tool .hideprint,.bode-tool button,.bode-tool .sidebar select,.bode-tool .viewlabel{display:none!important}
+ .bode-tool .workspace{display:block}.bode-tool .sidebar{position:static;border:0;padding:0}.bode-tool .panel{break-inside:avoid;border:0;padding:0}.bode-tool .charts[data-view=both]{grid-template-columns:repeat(2,minmax(0,1fr))}.bode-tool .plot{max-height:none}
+}
