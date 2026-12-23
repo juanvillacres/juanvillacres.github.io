@@ -14,7 +14,7 @@ Nota: Las pruebas estarán disponibles bajo pedido, con el compromiso de enviar 
 - **Prueba 1** — [Prueba 1](prueba1_3.pdf)
 - **Prueba 2** — [Prueba 2](prueba2_3.pdf)
 - **Prueba 3** — [Prueba 3](prueba3_3.pdf)
-- **Prueba 4** — [Prueba 4](prueba4_3.pdf)
+- **Prueba 4** — {{< unavailable "Prueba 4" >}}
 
 ### Solutions
 #### Las soluciones son cortesía de alumnos voluntarios. Pueden contener errores, revisar con cuidado.
